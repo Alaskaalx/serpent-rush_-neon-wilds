@@ -1,0 +1,16 @@
+{
+  "name": "Serpent Rush: Neon Wilds",
+  "short_name": "Serpent Rush",
+  "description": "Endless runner 3D modular com Three.js em trilhas suspensas entre ruínas antigas.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0B1215",
+  "theme_color": "#10B981",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Política de Privacidade — Serpent Rush: Neon Wilds</title>
+    <link rel="stylesheet" href="./legal.css" />
+  </head>
+  <body>
+    <main class="page-wrap">
+      <header class="doc-header">
+        <div class="brand-row">
+          <span class="brand-name">Serpent Rush: Neon Wilds</span>
+          <span class="doc-meta">Versão 1.0 · Atualizado em 19/11/2026</span>
+        </div>
+        <h1>Política de Privacidade</h1>
+        <p class="subtitle">
+          Transparência sobre dados tratados em Serpent Rush: Neon Wilds, em conformidade com a LGPD
+          (Lei nº 13.709/2018) e princípios internacionais de proteção de dados.
+        </p>
+        <div class="notice-box info">
+          <strong>Compromisso de minimização:</strong> Na configuração atual auditada, o jogo
+          <strong>não possui formulário de cadastro próprio</strong> e <strong>não coleta e-mail, CPF,
+          telefone, endereço ou localização precisa</strong> do jogador.
+        </div>
+      </header>
+
+      <section class="doc-section">
+        <h2>1. Controlador / Responsável pelo Tratamento</h2>
+        <div class="field-grid">
+          <div class="field-card">
+            <span class="field-label">Responsável</span>
+            <span class="field-value">AlaskaLx (<span class="placeholder">PREENCHER: Nome civil ou Razão Social</span>)</span>
+          </div>
+          <div class="field-card">
+            <span class="field-label">Encarregado / Contato de Privacidade (DPO)</span>
+            <span class="field-value"><span class="placeholder">PREENCHER: E-mail de privacidade/LGPD</span></span>
+          </div>
+        </div>
+      </section>
+
+      <section class="doc-section">
+        <h2>2. Quais Dados São Tratados e Finalidade Real</h2>
+        <p>
+          Esta política reflete estritamente o funcionamento técnico verificado na auditoria do jogo:
+        </p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Categoria</th>
+                <th>O que é armazenado/tratado</th>
+                <th>Onde fica armazenado</th>
+                <th>Finalidade</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Progresso e preferências locais</td>
+                <td>Recordes, cristais virtuais, nível, skins/itens desbloqueados, missões, configurações de áudio e qualidade gráfica</td>
+                <td><code>localStorage</code> do navegador (e opcionalmente <code>CrazyGames SDK.data</code> quando jogado na CrazyGames)</td>
+                <td>Manter o progresso e preferências do jogador entre sessões</td>
+              </tr>
+              <tr>
+                <td>Estado de sessão de apresentação</td>
+                <td>Indicador booleano (<code>serpent_rush_cg_intro_played_v1</code>)</td>
+                <td><code>sessionStorage</code> do navegador</td>
+                <td>Evitar repetição do vídeo introdutório durante a mesma sessão</td>
+              </tr>
+              <tr>
+                <td>Perfil público da plataforma (quando ativo)</td>
+                <td>Nome de usuário público e URL de avatar fornecidos pela CrazyGames, se o jogador estiver autenticado</td>
+                <td>Memória de execução (sessão) e exibição na interface/ranking</td>
+                <td>Identificar o jogador no menu e no ranking sem exigir conta própria</td>
+              </tr>
+              <tr>
+                <td>Dados técnicos do navegador</td>
+                <td>Capacidades WebGL, resolução da tela e estado online/offline</td>
+                <td>Processados localmente em memória (não enviados a servidor próprio)</td>
+                <td>Ajuste de renderização, responsividade e recuperação de contexto gráfico</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="doc-section">
+        <h2>3. Rankings, Perfil Público e Recursos Online Futuros</h2>
+        <p>
+          Atualmente, o jogo opera em modo local por padrão e <strong>não envia dados para um backend próprio</strong>,
+          a menos que um servidor oficial autorizado seja futuramente configurado pelo desenvolvedor.
+        </p>
+        <ul>
+          <li>
+            <strong>Perfil público sanitizado:</strong> O perfil público exibe apenas nome público (ou "Explorador Local"),
+            nível, estatísticas de corrida e coleção desbloqueada. Itens secretos ainda bloqueados são exibidos
+            apenas como silhuetas genéricas.
+          </li>
+          <li>
+            <strong>Ativação futura de backend próprio ou novas plataformas:</strong> Caso futuramente seja
+            ativado um servidor próprio de ranking global, sistema de contas, telemetria ou distribuição na
+            Apple App Store / Google Play Store, <strong>esta Política de Privacidade será atualizada
+            previamente</strong> para detalhar a base legal, os dados tratados, os prazos de retenção e os
+            mecanismos de consentimento exigidos.
+          </li>
+        </ul>
+      </section>
+
+      <section class="doc-section">
+        <h2>4. Cookies, Armazenamento Local e Integração com a CrazyGames</h2>
+        <p>
+          O jogo em si não grava cookies próprios de rastreamento publicitário. O armazenamento local utiliza
+          <code>localStorage</code> e <code>sessionStorage</code> estritamente para funcionamento do jogo.
+        </p>
+        <p>
+          Quando <strong>Serpent Rush: Neon Wilds</strong> é executado na plataforma <strong>CrazyGames</strong>,
+          o SDK oficial da CrazyGames (v3) pode processar dados técnicos, identificadores de sessão, preferências
+          de consentimento de cookies e veiculação de anúncios (<em>midgame</em> e <em>rewarded</em>) de acordo
+          com a <a href="https://www.crazygames.com/privacy-policy" target="_blank" rel="noopener noreferrer">Política de Privacidade da CrazyGames</a>.
+          Além disso, a página carrega fontes tipográficas via Google Fonts, sujeitas às políticas técnicas do provedor.
+        </p>
+      </section>
+
+      <section class="doc-section">
+        <h2>5. Compartilhamento com Provedores</h2>
+        <p>
+          O desenvolvedor não vende nem comercializa dados pessoais de jogadores. O tratamento por terceiros
+          restringe-se aos provedores estritamente necessários ao ambiente de execução:
+        </p>
+        <ul>
+          <li><strong>CrazyGames:</strong> quando o jogo for acessado pelo portal CrazyGames (SDK de anúncios, conta de usuário e sincronização de progresso em nuvem).</li>
+          <li><strong>Google Fonts:</strong> carregamento opcional de fontes visuais pelo navegador.</li>
+        </ul>
+      </section>
+
+      <section class="doc-section">
+        <h2>6. Retenção, Exclusão e Direitos dos Titulares (LGPD e Normas Aplicáveis)</h2>
+        <p>
+          Os dados salvos localmente permanecem no dispositivo do usuário até que o próprio jogador limpe os dados
+          do site nas configurações do navegador. Dados sincronizados pela conta CrazyGames seguem as regras de
+          retenção e exclusão da própria plataforma.
+        </p>
+        <p>Nos termos da LGPD (art. 18) e demais normas aplicáveis, o titular tem direito a:</p>
+        <ul>
+          <li>Confirmação da existência de tratamento e acesso aos dados;</li>
+          <li>Correção de dados incompletos, inexatos ou desatualizados;</li>
+          <li>Anonimização, bloqueio ou eliminação de dados desnecessários ou tratados em desconformidade;</li>
+          <li>Informação sobre entidades públicas e privadas com as quais houve compartilhamento;</li>
+          <li>Revogação de consentimento, quando o tratamento depender dessa base legal.</li>
+        </ul>
+        <p>
+          Solicitações relacionadas à privacidade podem ser enviadas para:
+          <span class="placeholder">PREENCHER: E-mail de privacidade/LGPD</span>.
+        </p>
+      </section>
+
+      <section class="doc-section">
+        <h2>7. Segurança da Informação</h2>
+        <p>
+          O jogo aplica medidas técnicas de segurança proporcionais à sua arquitetura, incluindo ausência de
+          segredos embutidos no código cliente, validação estrita de entradas e dados salvos, exigência de
+          conexão segura HTTPS para qualquer endpoint remoto futuro e ausência de logs com dados pessoais
+          desnecessários.
+        </p>
+      </section>
+
+      <nav class="nav-links" aria-label="Documentos legais relacionados">
+        <a class="nav-link" href="./termos-de-uso.html">Termos de Uso</a>
+        <a class="nav-link" href="./aviso-de-direitos-autorais.html">Aviso de Direitos Autorais</a>
+        <a class="nav-link" href="./creditos-e-licencas.html">Créditos e Licenças</a>
+      </nav>
+
+      <footer class="doc-footer">
+        <span>Serpent Rush: Neon Wilds · Desenvolvido por AlaskaLx</span>
+        <span>Versão 1.0 · 19/11/2026</span>
+      </footer>
+    </main>
+  </body>
+</html>

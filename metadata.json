@@ -1,0 +1,6 @@
+{
+  "name": "Serpent Rush: Neon Wilds",
+  "description": "Endless runner 3D modular com Three.js: serpente fantástica em trilhas suspensas entre ruínas antigas e cristais luminosos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
